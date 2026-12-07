@@ -1,0 +1,8 @@
+﻿src/modules/technovate-store
+node_modules
+.git
+.env
+.env.local
+*.md
+docs
+tests
